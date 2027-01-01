@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 270" role="img" aria-label="Minh Nguyễn — Portfolio and projects">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102d26"/><stop offset=".58" stop-color="#174b38"/><stop offset="1" stop-color="#286348"/></linearGradient>
+  <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#e3f7aa"/><stop offset="1" stop-color="#83bd74"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c5e4bb" stroke-opacity=".10"/></pattern>
+</defs>
+<rect width="1040" height="270" rx="22" fill="url(#bg)"/>
+<rect width="1040" height="270" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="#9dc98d" stroke-opacity=".21" stroke-width="1.2">
+<path d="M586 270C699 225 705 40 843 0M609 270C715 226 724 43 866 0M632 270C734 224 744 47 889 0M656 270C752 222 766 49 912 0M680 270C771 218 786 52 935 0M704 270C790 215 811 54 958 0M728 270C814 209 833 55 981 0M752 270C838 203 855 57 1004 0M776 270C858 197 879 59 1027 0M800 270C881 188 900 61 1040 8"/>
+</g>
+<g transform="translate(785 38) scale(3.05)">
+<path d="M32 8 53 20 42 27 32 21 22 27 11 20Z" fill="url(#leaf)"/>
+<path d="M53 20V43L32 56V43L42 37V27Z" fill="#70b88b"/>
+<path d="M32 56 11 43V20L22 27V37L32 43Z" fill="#b3e59a"/>
+<path d="m32 8 21 12-11 7-10-6 10-1Z" fill="#d6ed83"/>
+<path d="m32 43 10-6 11 6-21 13Z" fill="#4a9973"/>
+</g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="48" y="53" fill="#c8e99e" font-size="13" font-weight="700" letter-spacing="3">PERSONAL GITHUB</text>
+<text x="45" y="134" fill="#f5f8e9" font-size="64" font-weight="700" letter-spacing="-3">Minh Nguyễn</text>
+<text x="49" y="177" fill="#d7e8d8" font-size="21">Business analysis · Data analytics · Enterprise systems</text>
+<path d="M49 210h72" stroke="#c5e878" stroke-width="3" stroke-linecap="round"/>
+</g></svg>
