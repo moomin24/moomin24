@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/academy-dusk.png" width="100%" alt="Pixel-art academy at dusk. Hi, I’m Minh. Business analysis, data and systems.">
+  <img src="./assets/academy-morning.png" width="100%" alt="Pixel-art academy in a sunny mountain landscape with drifting clouds. Hi, I’m Minh. Business analysis, data and systems.">
 </p>
 
 <p align="center">
