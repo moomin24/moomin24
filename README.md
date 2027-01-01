@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/meadow-morning.png" width="100%" alt="Pixel-art mountain meadow in morning sunlight, with drifting clouds, wildflowers and birds. Hi, I’m Minh. Business analysis, data and systems.">
+  <img src="./assets/alpine-lake-pixel.png" width="100%" alt="Pixel-art alpine mountains reflected in a still lake, with evergreen forest and soft morning sunlight.">
 </p>
 
 <p align="center">
